@@ -1,0 +1,11 @@
+seed: 0
+device: cuda
+collocation: {n_ode: 2000}
+network: {width: 128, depth: 4, feature_scale: 0.01}
+loss:
+  weights:
+    ode: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+    ic: 10.0
+training: {lr: 0.001, iters: 100000, lr_halvings: 6, lbfgs: 10000, log_every: 1000,
+  ckpt_every: 50000}
+name: forward

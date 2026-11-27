@@ -1,0 +1,15 @@
+==========================================
+SLURM_CLUSTER_NAME = <cluster>
+SLURM_JOB_ACCOUNT = <account>
+SLURM_JOB_ID = 100707
+SLURM_JOB_NAME = sbinn
+SLURM_JOB_NODELIST = gpu03
+SLURM_JOB_USER = <user>
+SLURM_JOB_UID = <uid>
+SLURM_JOB_PARTITION = gpu
+SLURM_TASK_PID = 3710196
+SLURM_SUBMIT_DIR = <workdir>
+SLURM_CPUS_ON_NODE = 14
+SLURM_NTASKS = 1
+SLURM_TASK_PID = 3710196
+==========================================

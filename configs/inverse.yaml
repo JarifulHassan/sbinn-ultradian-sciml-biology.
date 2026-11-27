@@ -1,0 +1,60 @@
+# Inverse problem: settings shared by all cases ("ours" setup).
+#   python inverse.py --case test1                      -> this file
+#   python inverse.py --case test1 --setup reference    -> this file, then overridden by reference.yaml
+# Which parameters are unknown in each case: cases.yaml.   One-off changes: --set training.lr=5.0e-4
+# Note: write floats with a decimal point in the exponent form (1.0e-3, not 1e-3), PyYAML reads 1e-3 as text.
+
+seed: 0
+device: cpu                   # cpu | cuda
+
+domain:
+  t_end: 1800.0               # training window [0, t_end] min
+
+data:                         # synthetic glucose measurements
+  n_obs: 360                  # paper Fig 7
+  noise: 0.0                  # Gaussian noise, as a fraction of std(G)
+  sampling: uniform           # uniform: random times in [0, t_end] | integer_grid: random whole minutes + both ends
+  aux_end: true               # all 6 states known at t = t_end (paper's auxiliary loss, T1 = final time)
+
+collocation:                  # points where the ODE residual is enforced
+  points: equispaced          # equispaced (n_ode points) | integer (every whole minute)
+  n_ode: 2000
+
+network:
+  width: 128
+  depth: 4                    # hidden layers
+  feature_scale: 0.01         # features (c t, sin(k c t)), k = 1..5; 0.01 as in the reference code (fastest sin period ~125 min).
+                              # null -> c = 1/t_end: too smooth, cannot fit G (2026-11-22 runs: G data loss stuck from stage 1)
+  hard_constraint: false      # true: x(0) and x(t_end) built exactly into the network output
+
+params:                       # unknown parameters, p = lo + (hi - lo) * map(z) inside the bounds of model.yaml
+  map: sigmoid                # sigmoid | tanh  ((tanh(z) + 1)/2, reference code; same values)
+  init: random                # random | mid (middle of the bounds) | nominal (true value)
+  init_range: [0.1, 0.9]      # random init: fraction of the bounds
+  meal_size_bounds: [10000.0, 150000.0]   # [mg], when meal sizes are unknown
+  meal_time_window: 100.0                 # [min], true time +- window, when meal times are unknown
+
+model:
+  meal_onset: step            # step: 1[t >= t_j] | half: 0.5 (sign(t - t_j) + 1)
+  smooth_onset_width: 2.0     # [min] sigmoid onset when meal times are unknown (gives d loss / d t_j); 0 = off
+  kI_min: 1.0e-6              # lower clamp of kappa*Ii in f3
+
+loss:
+  residual_units: scaled      # scaled: t_end * (dy/dt - f/S) | reference: d(amount/100)/dt - f/100
+  weights:
+    ode: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]   # Ip, Ii, G, h1, h2, h3
+    ic: 10.0                  # x(0), ignored with hard_constraint
+    data: 100.0               # G observations (in reference units when residual_units = reference)
+    aux: 10.0                 # all states at t_end, ignored unless aux_end
+
+training:                     # stage 1: Adam on data/IC/aux only, stage 2: Adam on everything, stage 3: L-BFGS
+  lr: 1.0e-3
+  iters1: 2000
+  iters2: null                # null -> from cases.yaml (paper: 6e5, hidden nutrition 1.5e6)
+  lr_halvings: 6              # stage 2: halve the lr this many times (0 = constant)
+  lbfgs: 10000                # 0 = off
+  log_every: 1000
+  ckpt_every: 50000
+
+quick:                        # applied with --quick (smoke test)
+  training: {iters1: 1000, iters2: 5000, lbfgs: 200, log_every: 250}

@@ -1,0 +1,318 @@
+===== SBINN ultradian: job 100710, group rand_h2, mode full, node gpu03, Tue Nov 24 15:12:19 IST 2026 =====
+env: <home>/pytorch_gpu_venv   python: <home>/pytorch_gpu_venv/bin/python (Python 3.9.21)
+GPU 0: NVIDIA H100 PCIe (UUID: GPU-<uuid>)
+torch 2.5.1+cu124 | cuda True | deepxde 1.15.1
+
+----- starting 2 runs on 1 GPU(s) -----
+  hidden2_rand_seed0 gpu 0  pid 3712211  python inverse.py --case hidden2 --setup reference --set params.init=random --seed 0 --out runs_rand/hidden2_seed0 --device cuda 
+  hidden2_rand_seed1 gpu 0  pid 3712212  python inverse.py --case hidden2 --setup reference --set params.init=random --seed 1 --out runs_rand/hidden2_seed1 --device cuda 
+
+----- progress 15:23 -----
+  hidden2_rand_seed0 iter 33000
+  hidden2_rand_seed1 iter 33000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 15:33 -----
+  hidden2_rand_seed0 iter 69000
+  hidden2_rand_seed1 iter 69000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 15:43 -----
+  hidden2_rand_seed0 iter 104000
+  hidden2_rand_seed1 iter 104000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 15:53 -----
+  hidden2_rand_seed0 iter 139000
+  hidden2_rand_seed1 iter 139000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 16:03 -----
+  hidden2_rand_seed0 iter 175000
+  hidden2_rand_seed1 iter 175000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 16:13 -----
+  hidden2_rand_seed0 iter 210000
+  hidden2_rand_seed1 iter 210000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 16:23 -----
+  hidden2_rand_seed0 iter 246000
+  hidden2_rand_seed1 iter 246000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 16:33 -----
+  hidden2_rand_seed0 iter 281000
+  hidden2_rand_seed1 iter 281000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 16:43 -----
+  hidden2_rand_seed0 iter 317000
+  hidden2_rand_seed1 iter 317000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 16:53 -----
+  hidden2_rand_seed0 iter 352000
+  hidden2_rand_seed1 iter 352000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 17:03 -----
+  hidden2_rand_seed0 iter 388000
+  hidden2_rand_seed1 iter 388000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 17:13 -----
+  hidden2_rand_seed0 iter 423000
+  hidden2_rand_seed1 iter 423000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 17:23 -----
+  hidden2_rand_seed0 iter 458000
+  hidden2_rand_seed1 iter 458000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 17:33 -----
+  hidden2_rand_seed0 iter 494000
+  hidden2_rand_seed1 iter 494000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 17:43 -----
+  hidden2_rand_seed0 iter 529000
+  hidden2_rand_seed1 iter 529000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 17:53 -----
+  hidden2_rand_seed0 iter 565000
+  hidden2_rand_seed1 iter 565000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 18:03 -----
+  hidden2_rand_seed0 iter 601000
+  hidden2_rand_seed1 iter 601000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 18:13 -----
+  hidden2_rand_seed0 iter 636000
+  hidden2_rand_seed1 iter 636000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 18:23 -----
+  hidden2_rand_seed0 iter 671000
+  hidden2_rand_seed1 iter 671000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 18:33 -----
+  hidden2_rand_seed0 iter 707000
+  hidden2_rand_seed1 iter 707000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 18:43 -----
+  hidden2_rand_seed0 iter 742000
+  hidden2_rand_seed1 iter 742000
+  gpu 0, 99 %, 1742 MiB
+
+----- progress 18:53 -----
+  hidden2_rand_seed0 iter 778000
+  hidden2_rand_seed1 iter 778000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 19:03 -----
+  hidden2_rand_seed0 iter 814000
+  hidden2_rand_seed1 iter 814000
+  gpu 0, 99 %, 1742 MiB
+
+----- progress 19:13 -----
+  hidden2_rand_seed0 iter 849000
+  hidden2_rand_seed1 iter 849000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 19:23 -----
+  hidden2_rand_seed0 iter 884000
+  hidden2_rand_seed1 iter 884000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 19:33 -----
+  hidden2_rand_seed0 iter 920000
+  hidden2_rand_seed1 iter 920000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 19:43 -----
+  hidden2_rand_seed0 iter 955000
+  hidden2_rand_seed1 iter 955000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 19:53 -----
+  hidden2_rand_seed0 iter 991000
+  hidden2_rand_seed1 iter 991000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 20:03 -----
+  hidden2_rand_seed0 iter 1026000
+  hidden2_rand_seed1 iter 1026000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 20:13 -----
+  hidden2_rand_seed0 iter 1062000
+  hidden2_rand_seed1 iter 1062000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 20:23 -----
+  hidden2_rand_seed0 iter 1097000
+  hidden2_rand_seed1 iter 1097000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 20:33 -----
+  hidden2_rand_seed0 iter 1133000
+  hidden2_rand_seed1 iter 1133000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 20:43 -----
+  hidden2_rand_seed0 iter 1168000
+  hidden2_rand_seed1 iter 1168000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 20:53 -----
+  hidden2_rand_seed0 iter 1204000
+  hidden2_rand_seed1 iter 1204000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 21:03 -----
+  hidden2_rand_seed0 iter 1239000
+  hidden2_rand_seed1 iter 1239000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 21:13 -----
+  hidden2_rand_seed0 iter 1275000
+  hidden2_rand_seed1 iter 1275000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 21:23 -----
+  hidden2_rand_seed0 iter 1310000
+  hidden2_rand_seed1 iter 1310000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 21:33 -----
+  hidden2_rand_seed0 iter 1346000
+  hidden2_rand_seed1 iter 1346000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 21:43 -----
+  hidden2_rand_seed0 iter 1381000
+  hidden2_rand_seed1 iter 1381000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 21:53 -----
+  hidden2_rand_seed0 iter 1417000
+  hidden2_rand_seed1 iter 1417000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 22:03 -----
+  hidden2_rand_seed0 iter 1452000
+  hidden2_rand_seed1 iter 1452000
+  gpu 0, 99 %, 1742 MiB
+
+----- progress 22:13 -----
+  hidden2_rand_seed0 iter 1488000
+  hidden2_rand_seed1 iter 1488000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 22:18 -----
+  hidden2_rand_seed0 DONE  Done in 423.9 min -> runs_rand/hidden2_seed0
+  hidden2_rand_seed1 DONE  Done in 423.9 min -> runs_rand/hidden2_seed1
+  gpu 0, 3 %, 0 MiB
+
+----- trainings finished Tue Nov 24 22:18:22 IST 2026 -----
+  hidden2_rand_seed0 OK      Done in 423.9 min -> runs_rand/hidden2_seed0
+  hidden2_rand_seed1 OK      Done in 423.9 min -> runs_rand/hidden2_seed1
+
+----- post-processing + figures -----
+
+=== runs_rand/hidden2_seed0  (hidden2_ref, 423.9 min) ===
+param           true        init    inferred    err %
+Vp                 3      3.5149       3.358    +11.9
+Vi                11      11.544      12.923    +17.5
+Vg                10      9.8876      10.155     +1.5
+E                0.2     0.16098     0.25457    +27.3
+tp                 6      4.6325      6.7013    +11.7
+ti               100      69.145      92.666     -7.3
+td                12      13.033      11.702     -2.5
+k             0.0083   0.0050184   0.0084054     +1.3
+Rm               209      336.21      230.78    +10.4
+a1               6.6       3.284      6.5378     -0.9
+C1               300       281.6      311.64     +3.9
+C2               144      124.58      51.584    -64.2
+C4                80      52.589      73.916     -7.6
+C5                26      34.279      25.466     -2.1
+Ub                72      85.244      73.733     +2.4
+U0C3            0.04    0.051559     0.04067     +1.7
+UmC3             0.9      0.4194     0.86337     -4.1
+Rg               180      146.07      183.14     +1.7
+alpha            7.5      7.6904      7.8172     +4.2
+beta           1.772      1.6058      1.8261     +3.1
+m1             60000       21924       60135     +0.2
+m2             40000       32970       40080     +0.2
+m3             50000       87042       50102     +0.2
+NN relative L2 error on [0,1800]: Ip 0.049, Ii 0.020, G 0.000, h1 0.040, h2 0.034, h3 0.030
+Forecast G rel. L2 error, t in (1800,3000]: 0.0028
+
+=== runs_rand/hidden2_seed1  (hidden2_ref, 423.9 min) ===
+param           true        init    inferred    err %
+Vp                 3       3.533           2    -33.3
+Vi                11      8.1307          15    +36.4
+Vg                10      11.572           7    -30.0
+E                0.2     0.25004     0.21604     +8.0
+tp                 6      7.3567      7.9999    +33.3
+ti               100      110.52         140    +40.0
+td                12      10.237      16.667    +38.9
+k             0.0083   0.0076831   0.0040941    -50.7
+Rm               209       192.8        41.8    -80.0
+a1               6.6      7.7179      3.9052    -40.8
+C1               300      254.36         540    +80.0
+C2               144      176.38      237.41    +64.9
+C4                80       49.68      29.551    -63.1
+C5                26       21.12      18.391    -29.3
+Ub                72      75.992      47.038    -34.7
+U0C3            0.04    0.036296   0.0090057    -77.5
+UmC3             0.9     0.46515     0.78918    -12.3
+Rg               180      287.33      305.43    +69.7
+alpha            7.5      9.3364       12.95    +72.7
+beta           1.772      2.5274      1.8942     +6.9
+m1             60000       44737       1e+05    +66.7
+m2             40000       87033       64785    +62.0
+m3             50000       77496       77774    +55.5
+NN relative L2 error on [0,1800]: Ip 0.452, Ii 0.335, G 0.002, h1 0.426, h2 0.411, h3 0.396
+Forecast G rel. L2 error, t in (1800,3000]: 0.1766
+                    run  data_loss  ode_loss    total  median_err
+runs_rand/hidden2_seed0   1.34e-08  1.27e-07  1.4e-07        3.05
+runs_rand/hidden2_seed1   2.44e-07  1.85e-06 2.09e-06        40.8
+
+chosen (lowest total loss): runs_rand/hidden2_seed0   median |param err| = 3.0%
+            true   initial  inferred  rel_error_percent
+parameter                                              
+Vp             3     3.515     3.358              11.93
+Vi            11     11.54     12.92              17.48
+Vg            10     9.888     10.15               1.55
+E            0.2     0.161    0.2546              27.28
+tp             6     4.633     6.701              11.69
+ti           100     69.15     92.67              -7.33
+td            12     13.03      11.7              -2.49
+k         0.0083  0.005018  0.008405               1.27
+Rm           209     336.2     230.8              10.42
+a1           6.6     3.284     6.538              -0.94
+C1           300     281.6     311.6               3.88
+C2           144     124.6     51.58             -64.18
+C4            80     52.59     73.92               -7.6
+C5            26     34.28     25.47              -2.06
+Ub            72     85.24     73.73               2.41
+U0C3        0.04   0.05156   0.04067               1.68
+UmC3         0.9    0.4194    0.8634              -4.07
+Rg           180     146.1     183.1               1.74
+alpha        7.5      7.69     7.817               4.23
+beta       1.772     1.606     1.826               3.05
+m1         6e+04 2.192e+04 6.014e+04               0.23
+m2         4e+04 3.297e+04 4.008e+04                0.2
+m3         5e+04 8.704e+04  5.01e+04                0.2
+-> runs_rand/best_hidden2.csv
+
+===== finished Tue Nov 24 22:18:38 IST 2026 =====

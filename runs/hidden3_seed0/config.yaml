@@ -1,0 +1,27 @@
+case: hidden3
+setup: ours
+unknown: [tp, ti, td, C2, C4, C5, Ub, U0C3, UmC3, Rg, alpha, beta, t1, t2, t3, m1,
+  m2, m3]
+seed: 0
+device: cuda
+domain: {t_end: 1800.0}
+data: {n_obs: 360, noise: 0.0, sampling: uniform, aux_end: true}
+collocation: {points: equispaced, n_ode: 2000}
+network: {width: 128, depth: 4, feature_scale: 0.01, hard_constraint: false}
+params:
+  map: sigmoid
+  init: random
+  init_range: [0.1, 0.9]
+  meal_size_bounds: [10000.0, 150000.0]
+  meal_time_window: 100.0
+model: {meal_onset: step, smooth_onset_width: 2.0, kI_min: 1.0e-06}
+loss:
+  residual_units: scaled
+  weights:
+    ode: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+    ic: 10.0
+    data: 100.0
+    aux: 10.0
+training: {lr: 0.001, iters1: 2000, iters2: 1500000, lr_halvings: 6, lbfgs: 10000,
+  log_every: 1000, ckpt_every: 50000}
+name: hidden3

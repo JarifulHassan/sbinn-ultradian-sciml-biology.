@@ -1,0 +1,27 @@
+case: test2
+setup: reference
+unknown: [Vp, Vi, Vg, E, tp, ti, td, k, Rm, a1, C1, C2, C4, C5, Ub, U0C3, UmC3, Rg,
+  alpha, beta]
+seed: 0
+device: cuda
+domain: {t_end: 1799.0}
+data: {n_obs: 360, noise: 0.0, sampling: integer_grid, aux_end: false}
+collocation: {points: integer, n_ode: 2000}
+network: {width: 128, depth: 3, feature_scale: 0.01, hard_constraint: true}
+params:
+  map: tanh
+  init: random
+  init_range: [0.1, 0.9]
+  meal_size_bounds: [10000.0, 100000.0]
+  meal_time_window: 10.0
+model: {meal_onset: half, smooth_onset_width: 0.0, kI_min: 0.001}
+loss:
+  residual_units: reference
+  weights:
+    ode: [1.0, 1.0, 0.01, 1.0, 1.0, 1.0]
+    ic: 10.0
+    data: 0.01
+    aux: 10.0
+training: {lr: 0.001, iters1: 2000, iters2: 600000, lr_halvings: 0, lbfgs: 0, log_every: 1000,
+  ckpt_every: 50000}
+name: test2_ref

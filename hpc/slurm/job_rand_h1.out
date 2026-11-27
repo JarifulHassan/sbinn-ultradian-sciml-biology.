@@ -1,0 +1,294 @@
+===== SBINN ultradian: job 100709, group rand_h1, mode full, node gpu02, Tue Nov 24 14:51:43 IST 2026 =====
+env: <home>/pytorch_gpu_venv   python: <home>/pytorch_gpu_venv/bin/python (Python 3.9.21)
+GPU 0: NVIDIA H100 PCIe (UUID: GPU-<uuid>)
+torch 2.5.1+cu124 | cuda True | deepxde 1.15.1
+
+----- starting 2 runs on 1 GPU(s) -----
+  hidden1_rand_seed0 gpu 0  pid 729164   python inverse.py --case hidden1 --setup reference --set params.init=random --seed 0 --out runs_rand/hidden1_seed0 --device cuda 
+  hidden1_rand_seed1 gpu 0  pid 729165   python inverse.py --case hidden1 --setup reference --set params.init=random --seed 1 --out runs_rand/hidden1_seed1 --device cuda 
+
+----- progress 15:02 -----
+  hidden1_rand_seed0 iter 35000
+  hidden1_rand_seed1 iter 35000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 15:12 -----
+  hidden1_rand_seed0 iter 73000
+  hidden1_rand_seed1 iter 73000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 15:22 -----
+  hidden1_rand_seed0 iter 111000
+  hidden1_rand_seed1 iter 111000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 15:32 -----
+  hidden1_rand_seed0 iter 148000
+  hidden1_rand_seed1 iter 148000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 15:42 -----
+  hidden1_rand_seed0 iter 186000
+  hidden1_rand_seed1 iter 186000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 15:52 -----
+  hidden1_rand_seed0 iter 223000
+  hidden1_rand_seed1 iter 223000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 16:02 -----
+  hidden1_rand_seed0 iter 261000
+  hidden1_rand_seed1 iter 261000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 16:12 -----
+  hidden1_rand_seed0 iter 298000
+  hidden1_rand_seed1 iter 298000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 16:22 -----
+  hidden1_rand_seed0 iter 336000
+  hidden1_rand_seed1 iter 336000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 16:32 -----
+  hidden1_rand_seed0 iter 374000
+  hidden1_rand_seed1 iter 374000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 16:42 -----
+  hidden1_rand_seed0 iter 412000
+  hidden1_rand_seed1 iter 412000
+  gpu 0, 99 %, 1742 MiB
+
+----- progress 16:52 -----
+  hidden1_rand_seed0 iter 450000
+  hidden1_rand_seed1 iter 450000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 17:02 -----
+  hidden1_rand_seed0 iter 487000
+  hidden1_rand_seed1 iter 487000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 17:12 -----
+  hidden1_rand_seed0 iter 525000
+  hidden1_rand_seed1 iter 525000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 17:22 -----
+  hidden1_rand_seed0 iter 563000
+  hidden1_rand_seed1 iter 563000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 17:32 -----
+  hidden1_rand_seed0 iter 601000
+  hidden1_rand_seed1 iter 602000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 17:42 -----
+  hidden1_rand_seed0 iter 640000
+  hidden1_rand_seed1 iter 640000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 17:52 -----
+  hidden1_rand_seed0 iter 678000
+  hidden1_rand_seed1 iter 678000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 18:02 -----
+  hidden1_rand_seed0 iter 716000
+  hidden1_rand_seed1 iter 716000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 18:12 -----
+  hidden1_rand_seed0 iter 754000
+  hidden1_rand_seed1 iter 754000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 18:22 -----
+  hidden1_rand_seed0 iter 793000
+  hidden1_rand_seed1 iter 793000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 18:32 -----
+  hidden1_rand_seed0 iter 831000
+  hidden1_rand_seed1 iter 831000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 18:42 -----
+  hidden1_rand_seed0 iter 869000
+  hidden1_rand_seed1 iter 869000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 18:52 -----
+  hidden1_rand_seed0 iter 908000
+  hidden1_rand_seed1 iter 908000
+  gpu 0, 99 %, 1742 MiB
+
+----- progress 19:02 -----
+  hidden1_rand_seed0 iter 946000
+  hidden1_rand_seed1 iter 946000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 19:12 -----
+  hidden1_rand_seed0 iter 985000
+  hidden1_rand_seed1 iter 985000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 19:22 -----
+  hidden1_rand_seed0 iter 1023000
+  hidden1_rand_seed1 iter 1023000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 19:33 -----
+  hidden1_rand_seed0 iter 1061000
+  hidden1_rand_seed1 iter 1061000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 19:43 -----
+  hidden1_rand_seed0 iter 1099000
+  hidden1_rand_seed1 iter 1099000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 19:53 -----
+  hidden1_rand_seed0 iter 1138000
+  hidden1_rand_seed1 iter 1138000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 20:03 -----
+  hidden1_rand_seed0 iter 1176000
+  hidden1_rand_seed1 iter 1176000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 20:13 -----
+  hidden1_rand_seed0 iter 1214000
+  hidden1_rand_seed1 iter 1214000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 20:23 -----
+  hidden1_rand_seed0 iter 1252000
+  hidden1_rand_seed1 iter 1252000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 20:33 -----
+  hidden1_rand_seed0 iter 1291000
+  hidden1_rand_seed1 iter 1291000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 20:43 -----
+  hidden1_rand_seed0 iter 1329000
+  hidden1_rand_seed1 iter 1329000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 20:53 -----
+  hidden1_rand_seed0 iter 1367000
+  hidden1_rand_seed1 iter 1367000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 21:03 -----
+  hidden1_rand_seed0 iter 1405000
+  hidden1_rand_seed1 iter 1405000
+  gpu 0, 99 %, 1742 MiB
+
+----- progress 21:13 -----
+  hidden1_rand_seed0 iter 1444000
+  hidden1_rand_seed1 iter 1444000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 21:23 -----
+  hidden1_rand_seed0 iter 1482000
+  hidden1_rand_seed1 iter 1482000
+  gpu 0, 98 %, 1742 MiB
+
+----- progress 21:29 -----
+  hidden1_rand_seed0 DONE  Done in 395.1 min -> runs_rand/hidden1_seed0
+  hidden1_rand_seed1 DONE  Done in 395.1 min -> runs_rand/hidden1_seed1
+  gpu 0, 3 %, 0 MiB
+
+----- trainings finished Tue Nov 24 21:29:06 IST 2026 -----
+  hidden1_rand_seed0 OK      Done in 395.1 min -> runs_rand/hidden1_seed0
+  hidden1_rand_seed1 OK      Done in 395.1 min -> runs_rand/hidden1_seed1
+
+----- post-processing + figures -----
+
+=== runs_rand/hidden1_seed0  (hidden1_ref, 395.1 min) ===
+param           true        init    inferred    err %
+E                0.2     0.25149      0.2129     +6.4
+tp                 6      6.2719      6.5397     +9.0
+ti               100      98.502      94.348     -5.7
+td                12      10.874      11.797     -1.7
+k             0.0083   0.0037599   0.0083975     +1.2
+Rm               209      80.026      210.59     +0.8
+a1               6.6      7.2756      6.5655     -0.5
+C1               300      181.39      309.93     +3.3
+C2               144      231.65       51.29    -64.4
+C4                80      39.806      73.974     -7.5
+C5                26      24.406      25.621     -1.5
+Ub                72      62.292      71.685     -0.4
+U0C3            0.04    0.026294     0.04076     +1.9
+UmC3             0.9      1.1866     0.84115     -6.5
+Rg               180      213.11      180.11     +0.1
+alpha            7.5      9.6673      7.7294     +3.1
+beta           1.772     0.82574      1.8204     +2.7
+m1             60000       44398       59304     -1.2
+m2             40000       56428       39539     -1.2
+m3             50000       49724       49423     -1.2
+NN relative L2 error on [0,1800]: Ip 0.035, Ii 0.014, G 0.000, h1 0.028, h2 0.024, h3 0.021
+Forecast G rel. L2 error, t in (1800,3000]: 0.0028
+
+=== runs_rand/hidden1_seed1  (hidden1_ref, 395.1 min) ===
+param           true        init    inferred    err %
+E                0.2      0.2533     0.21384     +6.9
+tp                 6      4.5654      6.5424     +9.0
+ti               100      120.97       94.53     -5.5
+td                12      14.585      11.801     -1.7
+k             0.0083    0.012804   0.0083909     +1.1
+Rm               209      252.98      206.44     -1.2
+a1               6.6      3.7329      6.5548     -0.7
+C1               300       277.7      309.07     +3.0
+C2               144      132.84      54.385    -62.2
+C4                80      93.551      76.036     -5.0
+C5                26      22.044      25.673     -1.3
+Ub                72       88.19      72.119     +0.2
+U0C3            0.04     0.02484     0.03862     -3.5
+UmC3             0.9     0.73106     0.86824     -3.5
+Rg               180      189.98      179.24     -0.4
+alpha            7.5      6.8055      7.7457     +3.3
+beta           1.772     0.91583       1.794     +1.2
+m1             60000       88540       59282     -1.2
+m2             40000       68773       39541     -1.1
+m3             50000       78979       49399     -1.2
+NN relative L2 error on [0,1800]: Ip 0.036, Ii 0.012, G 0.000, h1 0.029, h2 0.024, h3 0.022
+Forecast G rel. L2 error, t in (1800,3000]: 0.0025
+                    run  data_loss  ode_loss    total  median_err
+runs_rand/hidden1_seed0   1.54e-08  1.12e-07 1.27e-07        1.79
+runs_rand/hidden1_seed1   1.03e-07  4.25e-07 5.27e-07        1.46
+
+chosen (lowest total loss): runs_rand/hidden1_seed0   median |param err| = 1.8%
+            true   initial  inferred  rel_error_percent
+parameter                                              
+E            0.2    0.2515    0.2129               6.45
+tp             6     6.272      6.54                  9
+ti           100      98.5     94.35              -5.65
+td            12     10.87      11.8              -1.69
+k         0.0083   0.00376  0.008398               1.18
+Rm           209     80.03     210.6               0.76
+a1           6.6     7.276     6.565              -0.52
+C1           300     181.4     309.9               3.31
+C2           144     231.7     51.29             -64.38
+C4            80     39.81     73.97              -7.53
+C5            26     24.41     25.62              -1.46
+Ub            72     62.29     71.69              -0.44
+U0C3        0.04   0.02629   0.04076                1.9
+UmC3         0.9     1.187    0.8412              -6.54
+Rg           180     213.1     180.1               0.06
+alpha        7.5     9.667     7.729               3.06
+beta       1.772    0.8257      1.82               2.73
+m1         6e+04  4.44e+04  5.93e+04              -1.16
+m2         4e+04 5.643e+04 3.954e+04              -1.15
+m3         5e+04 4.972e+04 4.942e+04              -1.15
+-> runs_rand/best_hidden1.csv
+
+===== finished Tue Nov 24 21:29:28 IST 2026 =====

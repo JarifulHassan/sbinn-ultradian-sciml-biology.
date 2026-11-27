@@ -1,0 +1,30 @@
+# Forward problem: all parameters and meals known; the SBINN solves the ODEs from x(0) alone (no data).
+#   python forward.py            python forward.py --quick            python forward.py --set training.iters=50000
+# (The paper has no forward test for this model; these settings are ours.)
+
+seed: 0
+device: cpu                   # cpu | cuda
+
+collocation:
+  n_ode: 2000                 # equispaced points on [0, 1800]
+
+network:
+  width: 128
+  depth: 4                    # hidden layers
+  feature_scale: 0.01         # as reference code; null -> 1/t_end was too smooth (2026-11-22 runs)
+
+loss:
+  weights:
+    ode: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+    ic: 10.0
+
+training:
+  lr: 1.0e-3
+  iters: 100000               # Adam
+  lr_halvings: 6              # halve the lr this many times (0 = constant)
+  lbfgs: 10000                # 0 = off
+  log_every: 1000
+  ckpt_every: 50000
+
+quick:
+  training: {iters: 5000, lbfgs: 200, log_every: 250}

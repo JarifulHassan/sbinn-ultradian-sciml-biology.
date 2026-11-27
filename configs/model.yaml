@@ -1,0 +1,53 @@
+# Ultradian glucose-insulin model (Sturis et al. 1991; Yazdani et al. 2020, S3 Table + S4 Text).
+# Used by everything (data generation, SBINN residual, post-processing).
+#
+# States, concentration form:  Ip, Ii [uU/ml]   G [mg/dl]   h1, h2, h3 [uU/ml]
+# Meal sizes in mg (60 g -> 60000), nutritional driver IG(t) in mg/min.
+
+nominal:            # "true" parameter values (paper Table 5)
+  Vp: 3.0           # [l]       plasma insulin volume
+  Vi: 11.0          # [l]       remote insulin volume
+  Vg: 10.0          # [l]       glucose space
+  E: 0.2            # [l/min]   insulin exchange rate plasma <-> remote
+  tp: 6.0           # [min]     plasma insulin degradation time
+  ti: 100.0         # [min]     remote insulin degradation time
+  td: 12.0          # [min]     delay plasma insulin -> glucose production
+  k: 0.0083         # [1/min]   meal absorption decay constant
+  Rm: 209.0         # [mU/min]  f1: max insulin production
+  a1: 6.6           # [-]       f1
+  C1: 300.0         # [mg/l]    f1
+  C2: 144.0         # [mg/l]    f2: insulin-independent utilisation
+  C4: 80.0          # [uU/ml]   kappa
+  C5: 26.0          # [uU/ml]   f4: delayed glucose production
+  Ub: 72.0          # [mg/min]  f2
+  U0C3: 0.04        # U0/C3     f3 (only the ratio enters, C3 = 100 mg/l)
+  UmC3: 0.9         # Um/C3     f3
+  Rg: 180.0         # [mg/min]  f4: max glucose production
+  alpha: 7.5        # [-]       f4
+  beta: 1.772       # [-]       f3
+
+# Search ranges for the inverse problem (paper S3 Table): these seven from Sturis et al. (1991),
+# every other parameter: (0.2 x, 1.8 x) of its nominal value.
+bounds:
+  Vp: [2.0, 4.0]
+  Vi: [7.0, 15.0]
+  Vg: [7.0, 13.0]
+  E: [0.1, 0.3]
+  tp: [4.0, 8.0]
+  ti: [60.0, 140.0]
+  td: [8.333333333333334, 16.666666666666668]   # (25/3, 50/3)
+bounds_default_factor: [0.2, 1.8]
+
+meals:
+  train:            # nutrition events in the training window (S4 Text)
+    times: [300.0, 650.0, 1100.0]           # [min]
+    sizes: [60000.0, 40000.0, 50000.0]      # [mg]
+  forecast:         # + one unseen meal used only for forecasting (paper Fig 8)
+    times: [300.0, 650.0, 1100.0, 2000.0]
+    sizes: [60000.0, 40000.0, 50000.0, 100000.0]
+
+initial_state: [12.0, 4.0, 110.0, 0.0, 0.0, 0.0]       # x(0) (S4 Text)
+state_names: [Ip, Ii, G, h1, h2, h3]
+state_scale: [25.0, 15.0, 110.0, 25.0, 25.0, 25.0]     # output scaling, ~ mean of each state
+t_end: 1800.0                                         # training window [0, t_end] min
+t_forecast: 3000.0

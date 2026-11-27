@@ -1,0 +1,14 @@
+{
+  "test": "forward",
+  "case": "forward",
+  "setup": "ours",
+  "unknown": [],
+  "init": {},
+  "inferred": {},
+  "truth": {},
+  "train_seconds": 2123.7798430919647,
+  "final_loss_adam": 0.2223368138074875,
+  "lbfgs_used": true,
+  "stopped_early": false,
+  "final_step": 100002
+}

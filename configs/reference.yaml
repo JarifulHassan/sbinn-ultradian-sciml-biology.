@@ -1,0 +1,43 @@
+# "reference" setup: overrides inverse.yaml to reproduce the authors' code
+# (github.com/lu-group/sbinn, glucose_insulin.py; Yazdani et al. 2020).
+#   python inverse.py --case test1 --setup reference
+# Only difference kept: the data are generated with k = 0.0083 (paper value); the reference used 1/120.
+
+domain:
+  t_end: 1799.0
+
+data:
+  sampling: integer_grid      # 360 of the whole minutes 1..1798, plus t = 0 and t = 1799
+  aux_end: false              # replaced by the hard constraint below
+
+collocation:
+  points: integer             # t = 0, 1, ..., 1799
+
+network:
+  depth: 3                    # [1] + [128]*3 + [6]  (paper Table 1 "depth 4" = 4 weight layers)
+  feature_scale: 0.01         # features (0.01 t, sin(0.01 k t))
+  hard_constraint: true       # x = linear(x(0) -> x(t_end)) + tanh(t) tanh(t_end - t) * NN
+
+params:
+  map: tanh
+  init: mid                   # tanh(0): middle of the bounds = true value for almost all parameters
+  meal_size_bounds: [10000.0, 100000.0]
+  meal_time_window: 10.0
+
+model:
+  meal_onset: half
+  smooth_onset_width: 0.0
+  kI_min: 1.0e-3
+
+loss:
+  residual_units: reference
+  weights:
+    ode: [1.0, 1.0, 0.01, 1.0, 1.0, 1.0]
+    data: 0.01
+
+training:
+  lr_halvings: 0              # constant lr 1e-3
+  lbfgs: 0
+
+quick:
+  training: {lbfgs: 0}

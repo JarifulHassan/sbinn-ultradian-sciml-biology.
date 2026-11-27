@@ -1,0 +1,346 @@
+===== SBINN ultradian: job 100708, group rand_t2, mode full, node gpu01, Tue Nov 24 13:32:49 IST 2026 =====
+env: <home>/pytorch_gpu_venv   python: <home>/pytorch_gpu_venv/bin/python (Python 3.9.21)
+GPU 0: NVIDIA H100 PCIe (UUID: GPU-<uuid>)
+torch 2.5.1+cu124 | cuda True | deepxde 1.15.1
+
+----- starting 4 runs on 1 GPU(s) -----
+  test2_rand_seed0 gpu 0  pid 2033064  python inverse.py --case test2 --setup reference --set params.init=random --seed 0 --out runs_rand/test2_seed0 --device cuda 
+  test2_rand_seed1 gpu 0  pid 2033065  python inverse.py --case test2 --setup reference --set params.init=random --seed 1 --out runs_rand/test2_seed1 --device cuda 
+  test2_rand_seed2 gpu 0  pid 2033066  python inverse.py --case test2 --setup reference --set params.init=random --seed 2 --out runs_rand/test2_seed2 --device cuda 
+  test2_rand_seed3 gpu 0  pid 2033067  python inverse.py --case test2 --setup reference --set params.init=random --seed 3 --out runs_rand/test2_seed3 --device cuda 
+
+----- progress 13:43 -----
+  test2_rand_seed0 iter 21000
+  test2_rand_seed1 iter 21000
+  test2_rand_seed2 iter 21000
+  test2_rand_seed3 iter 21000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 13:53 -----
+  test2_rand_seed0 iter 43000
+  test2_rand_seed1 iter 43000
+  test2_rand_seed2 iter 43000
+  test2_rand_seed3 iter 43000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 14:03 -----
+  test2_rand_seed0 iter 65000
+  test2_rand_seed1 iter 65000
+  test2_rand_seed2 iter 65000
+  test2_rand_seed3 iter 65000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 14:13 -----
+  test2_rand_seed0 iter 87000
+  test2_rand_seed1 iter 87000
+  test2_rand_seed2 iter 87000
+  test2_rand_seed3 iter 87000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 14:23 -----
+  test2_rand_seed0 iter 109000
+  test2_rand_seed1 iter 109000
+  test2_rand_seed2 iter 109000
+  test2_rand_seed3 iter 109000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 14:33 -----
+  test2_rand_seed0 iter 131000
+  test2_rand_seed1 iter 131000
+  test2_rand_seed2 iter 131000
+  test2_rand_seed3 iter 131000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 14:43 -----
+  test2_rand_seed0 iter 153000
+  test2_rand_seed1 iter 153000
+  test2_rand_seed2 iter 153000
+  test2_rand_seed3 iter 153000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 14:53 -----
+  test2_rand_seed0 iter 175000
+  test2_rand_seed1 iter 175000
+  test2_rand_seed2 iter 175000
+  test2_rand_seed3 iter 175000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 15:03 -----
+  test2_rand_seed0 iter 197000
+  test2_rand_seed1 iter 197000
+  test2_rand_seed2 iter 197000
+  test2_rand_seed3 iter 197000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 15:13 -----
+  test2_rand_seed0 iter 219000
+  test2_rand_seed1 iter 219000
+  test2_rand_seed2 iter 219000
+  test2_rand_seed3 iter 219000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 15:23 -----
+  test2_rand_seed0 iter 241000
+  test2_rand_seed1 iter 241000
+  test2_rand_seed2 iter 241000
+  test2_rand_seed3 iter 241000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 15:33 -----
+  test2_rand_seed0 iter 263000
+  test2_rand_seed1 iter 263000
+  test2_rand_seed2 iter 263000
+  test2_rand_seed3 iter 263000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 15:43 -----
+  test2_rand_seed0 iter 285000
+  test2_rand_seed1 iter 285000
+  test2_rand_seed2 iter 285000
+  test2_rand_seed3 iter 285000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 15:53 -----
+  test2_rand_seed0 iter 307000
+  test2_rand_seed1 iter 307000
+  test2_rand_seed2 iter 307000
+  test2_rand_seed3 iter 307000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 16:03 -----
+  test2_rand_seed0 iter 329000
+  test2_rand_seed1 iter 329000
+  test2_rand_seed2 iter 329000
+  test2_rand_seed3 iter 329000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 16:13 -----
+  test2_rand_seed0 iter 351000
+  test2_rand_seed1 iter 351000
+  test2_rand_seed2 iter 351000
+  test2_rand_seed3 iter 351000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 16:23 -----
+  test2_rand_seed0 iter 374000
+  test2_rand_seed1 iter 374000
+  test2_rand_seed2 iter 374000
+  test2_rand_seed3 iter 374000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 16:33 -----
+  test2_rand_seed0 iter 396000
+  test2_rand_seed1 iter 396000
+  test2_rand_seed2 iter 396000
+  test2_rand_seed3 iter 396000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 16:43 -----
+  test2_rand_seed0 iter 418000
+  test2_rand_seed1 iter 418000
+  test2_rand_seed2 iter 418000
+  test2_rand_seed3 iter 418000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 16:53 -----
+  test2_rand_seed0 iter 440000
+  test2_rand_seed1 iter 440000
+  test2_rand_seed2 iter 440000
+  test2_rand_seed3 iter 440000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 17:03 -----
+  test2_rand_seed0 iter 462000
+  test2_rand_seed1 iter 462000
+  test2_rand_seed2 iter 462000
+  test2_rand_seed3 iter 462000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 17:13 -----
+  test2_rand_seed0 iter 484000
+  test2_rand_seed1 iter 484000
+  test2_rand_seed2 iter 484000
+  test2_rand_seed3 iter 484000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 17:23 -----
+  test2_rand_seed0 iter 506000
+  test2_rand_seed1 iter 506000
+  test2_rand_seed2 iter 506000
+  test2_rand_seed3 iter 506000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 17:33 -----
+  test2_rand_seed0 iter 528000
+  test2_rand_seed1 iter 528000
+  test2_rand_seed2 iter 528000
+  test2_rand_seed3 iter 528000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 17:43 -----
+  test2_rand_seed0 iter 550000
+  test2_rand_seed1 iter 550000
+  test2_rand_seed2 iter 550000
+  test2_rand_seed3 iter 550000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 17:53 -----
+  test2_rand_seed0 iter 572000
+  test2_rand_seed1 iter 572000
+  test2_rand_seed2 iter 572000
+  test2_rand_seed3 iter 572000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 18:03 -----
+  test2_rand_seed0 iter 594000
+  test2_rand_seed1 iter 594000
+  test2_rand_seed2 iter 594000
+  test2_rand_seed3 iter 594000
+  gpu 0, 100 %, 3481 MiB
+
+----- progress 18:07 -----
+  test2_rand_seed0 DONE  Done in 273.3 min -> runs_rand/test2_seed0
+  test2_rand_seed1 DONE  Done in 273.3 min -> runs_rand/test2_seed1
+  test2_rand_seed2 DONE  Done in 273.4 min -> runs_rand/test2_seed2
+  test2_rand_seed3 DONE  Done in 273.3 min -> runs_rand/test2_seed3
+  gpu 0, 3 %, 0 MiB
+
+----- trainings finished Tue Nov 24 18:07:50 IST 2026 -----
+  test2_rand_seed0 OK      Done in 273.3 min -> runs_rand/test2_seed0
+  test2_rand_seed1 OK      Done in 273.3 min -> runs_rand/test2_seed1
+  test2_rand_seed2 OK      Done in 273.4 min -> runs_rand/test2_seed2
+  test2_rand_seed3 OK      Done in 273.3 min -> runs_rand/test2_seed3
+
+----- post-processing + figures -----
+
+=== runs_rand/test2_seed0  (test2_ref, 273.3 min) ===
+param           true        init    inferred    err %
+Vp                 3      3.5149      3.3188    +10.6
+Vi                11      11.544      12.673    +15.2
+Vg                10      9.8876       10.22     +2.2
+E                0.2     0.16098     0.26109    +30.5
+tp                 6      4.6325      7.1566    +19.3
+ti               100      69.145      88.379    -11.6
+td                12      13.033      11.545     -3.8
+k             0.0083   0.0050184   0.0084767     +2.1
+Rm               209      336.21      240.31    +15.0
+a1               6.6       3.284      6.5352     -1.0
+C1               300       281.6      321.71     +7.2
+C2               144      124.58      53.209    -63.0
+C4                80      52.589      68.555    -14.3
+C5                26      34.279      25.177     -3.2
+Ub                72      85.244      74.351     +3.3
+U0C3            0.04    0.051559    0.042358     +5.9
+UmC3             0.9      0.4194     0.81085     -9.9
+Rg               180      146.07      185.09     +2.8
+alpha            7.5      7.6904      7.9816     +6.4
+beta           1.772      1.6058      1.8874     +6.5
+NN relative L2 error on [0,1800]: Ip 0.075, Ii 0.032, G 0.000, h1 0.060, h2 0.052, h3 0.046
+Forecast G rel. L2 error, t in (1800,3000]: 0.0052
+
+=== runs_rand/test2_seed1  (test2_ref, 273.3 min) ===
+param           true        init    inferred    err %
+Vp                 3       3.533      2.5783    -14.1
+Vi                11      8.1307      14.904    +35.5
+Vg                10      11.572           7    -30.0
+E                0.2     0.25004     0.18789     -6.1
+tp                 6      7.3567      4.0003    -33.3
+ti               100      110.52      139.99    +40.0
+td                12      10.237      16.667    +38.9
+k             0.0083   0.0076831    0.005957    -28.2
+Rm               209       192.8        41.8    -80.0
+a1               6.6      7.7179       2.908    -55.9
+C1               300      254.36         540    +80.0
+C2               144      176.38      259.17    +80.0
+C4                80       49.68      27.405    -65.7
+C5                26       21.12      17.325    -33.4
+Ub                72      75.992       14.48    -79.9
+U0C3            0.04    0.036296   0.0084325    -78.9
+UmC3             0.9     0.46515     0.76441    -15.1
+Rg               180      287.33      322.32    +79.1
+alpha            7.5      9.3364        13.5    +80.0
+beta           1.772      2.5274      2.5427    +43.5
+NN relative L2 error on [0,1800]: Ip 0.485, Ii 0.387, G 0.001, h1 0.454, h2 0.438, h3 0.419
+Forecast G rel. L2 error, t in (1800,3000]: 0.2938
+
+=== runs_rand/test2_seed2  (test2_ref, 273.4 min) ===
+param           true        init    inferred    err %
+Vp                 3      3.5995      2.9916     -0.3
+Vi                11      9.0918      11.741     +6.7
+Vg                10      11.461      10.249     +2.5
+E                0.2     0.21885     0.25516    +27.6
+tp                 6      6.4671      7.7607    +29.3
+ti               100      111.66      83.903    -16.1
+td                12      14.155      11.351     -5.4
+k             0.0083    0.012347   0.0085243     +2.7
+Rm               209      321.51      215.14     +2.9
+a1               6.6      4.5344      6.5016     -1.5
+C1               300      170.93       329.8     +9.9
+C2               144      217.06      53.601    -62.8
+C4                80      49.672      66.359    -17.1
+C5                26      16.747      24.905     -4.2
+Ub                72      100.13      75.298     +4.6
+U0C3            0.04    0.063865    0.043784     +9.5
+UmC3             0.9      1.2969     0.79968    -11.1
+Rg               180      183.85      187.53     +4.2
+alpha            7.5      6.3058      8.1493     +8.7
+beta           1.772      2.8801      1.9218     +8.5
+NN relative L2 error on [0,1800]: Ip 0.106, Ii 0.045, G 0.000, h1 0.085, h2 0.073, h3 0.064
+Forecast G rel. L2 error, t in (1800,3000]: 0.0071
+
+=== runs_rand/test2_seed3  (test2_ref, 273.3 min) ===
+param           true        init    inferred    err %
+Vp                 3      3.7389      2.3863    -20.5
+Vi                11      13.932      11.467     +4.2
+Vg                10      9.5999      10.354     +3.5
+E                0.2     0.19513     0.26828    +34.1
+tp                 6      5.2714      7.9985    +33.3
+ti               100       105.6      77.815    -22.2
+td                12      10.534      11.274     -6.1
+k             0.0083   0.0086677   0.0085849     +3.4
+Rm               209      317.17      184.76    -11.6
+a1               6.6      6.6522      6.2693     -5.0
+C1               300       425.6      360.21    +20.1
+C2               144      84.869      54.155    -62.4
+C4                80      119.27      55.277    -30.9
+C5                26       13.46      23.922     -8.0
+Ub                72      45.537      82.914    +15.2
+U0C3            0.04    0.051276    0.044034    +10.1
+UmC3             0.9     0.67189     0.73515    -18.3
+Rg               180      92.197      193.44     +7.5
+alpha            7.5      3.5332      8.9204    +18.9
+beta           1.772      2.4372      2.1685    +22.4
+NN relative L2 error on [0,1800]: Ip 0.188, Ii 0.102, G 0.000, h1 0.162, h2 0.144, h3 0.132
+Forecast G rel. L2 error, t in (1800,3000]: 0.0112
+                  run  data_loss  ode_loss    total  median_err
+runs_rand/test2_seed3   2.65e-07  2.32e-07 4.97e-07        16.7
+runs_rand/test2_seed2   2.97e-06  2.73e-07 3.24e-06         7.6
+runs_rand/test2_seed0   3.09e-06   1.9e-07 3.28e-06        6.88
+runs_rand/test2_seed1   7.23e-06  3.02e-06 1.02e-05        41.7
+
+chosen (lowest total loss): runs_rand/test2_seed3   median |param err| = 16.7%
+            true  initial  inferred  rel_error_percent
+parameter                                             
+Vp             3    3.739     2.386             -20.46
+Vi            11    13.93     11.47               4.25
+Vg            10      9.6     10.35               3.54
+E            0.2   0.1951    0.2683              34.14
+tp             6    5.271     7.999              33.31
+ti           100    105.6     77.81             -22.19
+td            12    10.53     11.27              -6.05
+k         0.0083 0.008668  0.008585               3.43
+Rm           209    317.2     184.8              -11.6
+a1           6.6    6.652     6.269              -5.01
+C1           300    425.6     360.2              20.07
+C2           144    84.87     54.16             -62.39
+C4            80    119.3     55.28              -30.9
+C5            26    13.46     23.92              -7.99
+Ub            72    45.54     82.91              15.16
+U0C3        0.04  0.05128   0.04403              10.08
+UmC3         0.9   0.6719    0.7351             -18.32
+Rg           180     92.2     193.4               7.46
+alpha        7.5    3.533      8.92              18.94
+beta       1.772    2.437     2.168              22.38
+-> runs_rand/best_test2.csv
+
+===== finished Tue Nov 24 18:07:53 IST 2026 =====

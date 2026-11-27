@@ -1,0 +1,610 @@
+===== SBINN ultradian: job 99336, group 1, mode full, node gpu02, Sat Nov 21 19:13:00 IST 2026 =====
+env: <home>/pytorch_gpu_venv   python: <home>/pytorch_gpu_venv/bin/python (Python 3.9.21)
+GPU 0: NVIDIA H100 PCIe (UUID: GPU-<uuid>)
+torch 2.5.1+cu124 | cuda True | deepxde 1.15.1
+
+----- starting 4 runs on 1 GPU(s) -----
+  forward      gpu 0  pid 577573   python forward.py --device cuda 
+  test1        gpu 0  pid 577574   python inverse.py --case test1 --device cuda 
+  hidden1      gpu 0  pid 577575   python inverse.py --case hidden1 --device cuda 
+  hidden1_ref  gpu 0  pid 577576   python inverse.py --case hidden1 --setup reference --device cuda 
+
+----- progress 19:23 -----
+  forward      iter 21000
+  test1        iter 21000
+  hidden1      iter 21000
+  hidden1_ref  iter 21000
+  gpu 0, 100 %, 3633 MiB
+
+----- progress 19:33 -----
+  forward      iter 44000
+  test1        iter 44000
+  hidden1      iter 44000
+  hidden1_ref  iter 44000
+  gpu 0, 100 %, 3633 MiB
+
+----- progress 19:43 -----
+  forward      iter 66000
+  test1        iter 66000
+  hidden1      iter 66000
+  hidden1_ref  iter 66000
+  gpu 0, 100 %, 3633 MiB
+
+----- progress 19:53 -----
+  forward      iter 88000
+  test1        iter 88000
+  hidden1      iter 88000
+  hidden1_ref  iter 88000
+  gpu 0, 100 %, 3633 MiB
+
+----- progress 20:03 -----
+  forward      iter 100000
+  test1        iter 113000
+  hidden1      iter 113000
+  hidden1_ref  iter 113000
+  gpu 0, 100 %, 3675 MiB
+
+----- progress 20:13 -----
+  forward      iter 101000
+  test1        iter 139000
+  hidden1      iter 139000
+  hidden1_ref  iter 139000
+  gpu 0, 100 %, 3675 MiB
+
+----- progress 20:23 -----
+  forward      iter 102000
+  test1        iter 165000
+  hidden1      iter 165000
+  hidden1_ref  iter 165000
+  gpu 0, 100 %, 3675 MiB
+
+----- progress 20:33 -----
+  forward      iter 103000
+  test1        iter 190000
+  hidden1      iter 190000
+  hidden1_ref  iter 190000
+  gpu 0, 100 %, 3675 MiB
+
+----- progress 20:43 -----
+  forward      iter 104000
+  test1        iter 216000
+  hidden1      iter 216000
+  hidden1_ref  iter 216000
+  gpu 0, 100 %, 3675 MiB
+
+----- progress 20:53 -----
+  forward      iter 105000
+  test1        iter 242000
+  hidden1      iter 242000
+  hidden1_ref  iter 242000
+  gpu 0, 100 %, 3675 MiB
+
+----- progress 21:03 -----
+  forward      iter 106000
+  test1        iter 268000
+  hidden1      iter 268000
+  hidden1_ref  iter 268000
+  gpu 0, 100 %, 3675 MiB
+
+----- progress 21:13 -----
+  forward      iter 107000
+  test1        iter 295000
+  hidden1      iter 295000
+  hidden1_ref  iter 295000
+  gpu 0, 100 %, 3675 MiB
+
+----- progress 21:23 -----
+  forward      iter 108000
+  test1        iter 321000
+  hidden1      iter 321000
+  hidden1_ref  iter 321000
+  gpu 0, 100 %, 3675 MiB
+
+----- progress 21:33 -----
+  forward      iter 109000
+  test1        iter 347000
+  hidden1      iter 347000
+  hidden1_ref  iter 347000
+  gpu 0, 100 %, 3675 MiB
+
+----- progress 21:43 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        iter 373000
+  hidden1      iter 373000
+  hidden1_ref  iter 373000
+  gpu 0, 100 %, 2732 MiB
+
+----- progress 21:53 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        iter 400000
+  hidden1      iter 400000
+  hidden1_ref  iter 400000
+  gpu 0, 100 %, 2732 MiB
+
+----- progress 22:03 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        iter 428000
+  hidden1      iter 428000
+  hidden1_ref  iter 428000
+  gpu 0, 100 %, 2732 MiB
+
+----- progress 22:13 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        iter 456000
+  hidden1      iter 456000
+  hidden1_ref  iter 456000
+  gpu 0, 99 %, 2732 MiB
+
+----- progress 22:23 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        iter 483000
+  hidden1      iter 483000
+  hidden1_ref  iter 483000
+  gpu 0, 100 %, 2732 MiB
+
+----- progress 22:33 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        iter 511000
+  hidden1      iter 511000
+  hidden1_ref  iter 511000
+  gpu 0, 99 %, 2732 MiB
+
+----- progress 22:43 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        iter 539000
+  hidden1      iter 539000
+  hidden1_ref  iter 539000
+  gpu 0, 100 %, 2732 MiB
+
+----- progress 22:53 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        iter 566000
+  hidden1      iter 566000
+  hidden1_ref  iter 566000
+  gpu 0, 100 %, 2732 MiB
+
+----- progress 23:03 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        iter 594000
+  hidden1      iter 594000
+  hidden1_ref  iter 594000
+  gpu 0, 99 %, 2732 MiB
+
+----- progress 23:13 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 629000
+  hidden1_ref  iter 629000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 23:23 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 666000
+  hidden1_ref  iter 666000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 23:33 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 703000
+  hidden1_ref  iter 703000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 23:43 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 741000
+  hidden1_ref  iter 741000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 23:53 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 778000
+  hidden1_ref  iter 778000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 00:03 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 815000
+  hidden1_ref  iter 816000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 00:13 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 853000
+  hidden1_ref  iter 853000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 00:23 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 891000
+  hidden1_ref  iter 891000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 00:33 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 928000
+  hidden1_ref  iter 928000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 00:43 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 965000
+  hidden1_ref  iter 965000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 00:53 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 1003000
+  hidden1_ref  iter 1003000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 01:03 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 1040000
+  hidden1_ref  iter 1040000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 01:13 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 1077000
+  hidden1_ref  iter 1077000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 01:23 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 1113000
+  hidden1_ref  iter 1113000
+  gpu 0, 97 %, 1802 MiB
+
+----- progress 01:33 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 1149000
+  hidden1_ref  iter 1149000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 01:43 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 1185000
+  hidden1_ref  iter 1185000
+  gpu 0, 97 %, 1802 MiB
+
+----- progress 01:53 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 1221000
+  hidden1_ref  iter 1221000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 02:03 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 1258000
+  hidden1_ref  iter 1258000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 02:13 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 1295000
+  hidden1_ref  iter 1295000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 02:23 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 1332000
+  hidden1_ref  iter 1332000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 02:33 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 1369000
+  hidden1_ref  iter 1369000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 02:43 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 1406000
+  hidden1_ref  iter 1406000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 02:53 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 1444000
+  hidden1_ref  iter 1444000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 03:03 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      iter 1481000
+  hidden1_ref  iter 1481000
+  gpu 0, 98 %, 1802 MiB
+
+----- progress 03:09 -----
+  forward      DONE  Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        DONE  Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      DONE  Done in 475.7 min -> <workdir>/runs/hidden1_seed0
+  hidden1_ref  DONE  Done in 475.7 min -> <workdir>/runs/hidden1_ref_seed0
+  gpu 0, 3 %, 0 MiB
+
+----- trainings finished Sun Nov 22 03:10:03 IST 2026 -----
+  forward      OK      Done in 147.8 min -> <workdir>/runs/forward_seed0
+  test1        OK      Done in 232.7 min -> <workdir>/runs/test1_seed0
+  hidden1      OK      Done in 475.7 min -> <workdir>/runs/hidden1_seed0
+  hidden1_ref  OK      Done in 475.7 min -> <workdir>/runs/hidden1_ref_seed0
+
+----- post-processing + figures -----
+runs:
+  runs/forward_seed0
+  runs/hidden1_ref_seed0
+  runs/hidden1_seed0
+  runs/hidden2_ref_seed0
+  runs/hidden2_seed0
+  runs/test1_ref_seed0
+  runs/test1_seed0
+  runs/test2_ref_seed0
+  runs/test2_seed0
+
+=== runs/forward_seed0  (forward, 147.8 min) ===
+param           true        init    inferred    err %
+NN relative L2 error on [0,1800]: Ip 0.182, Ii 0.099, G 0.072, h1 0.155, h2 0.136, h3 0.120
+Forecast G rel. L2 error, t in (1800,3000]: 0.0000
+
+=== runs/hidden1_ref_seed0  (hidden1_ref, 475.7 min) ===
+param           true        init    inferred    err %
+E                0.2         0.2       0.241    +20.5
+tp                 6           6      7.9794    +33.0
+ti               100         100      83.191    -16.8
+td                12        12.5      11.254     -6.2
+k             0.0083      0.0083   0.0085328     +2.8
+Rm               209         209      220.21     +5.4
+a1               6.6         6.6      6.6067     +0.1
+C1               300         300      324.85     +8.3
+C2               144         144      50.407    -65.0
+C4                80          80      68.895    -13.9
+C5                26          26      25.147     -3.3
+Ub                72          72      71.931     -0.1
+U0C3            0.04        0.04    0.042357     +5.9
+UmC3             0.9         0.9     0.78249    -13.1
+Rg               180         180      181.91     +1.1
+alpha            7.5         7.5      7.9952     +6.6
+beta           1.772       1.772      1.8645     +5.2
+m1             60000       55000       58433     -2.6
+m2             40000       55000       38936     -2.7
+m3             50000       55000       48661     -2.7
+NN relative L2 error on [0,1800]: Ip 0.088, Ii 0.029, G 0.000, h1 0.066, h2 0.053, h3 0.046
+Forecast G rel. L2 error, t in (1800,3000]: 0.0083
+
+=== runs/hidden1_seed0  (hidden1, 475.7 min) ===
+param           true        init    inferred    err %
+E                0.2     0.25149     0.25487    +27.4
+tp                 6      6.2719      7.1008    +18.3
+ti               100      98.502      78.238    -21.8
+td                12      10.874      16.667    +38.9
+k             0.0083   0.0037599     0.00166    -80.0
+Rm               209      80.026       73.66    -64.8
+a1               6.6      7.2756      7.3324    +11.1
+C1               300      181.39       206.8    -31.1
+C2               144      231.65      40.983    -71.5
+C4                80      39.806       56.16    -29.8
+C5                26      24.406      22.505    -13.4
+Ub                72      62.292      126.34    +75.5
+U0C3            0.04    0.026294   0.0080148    -80.0
+UmC3             0.9      1.1866      1.5741    +74.9
+Rg               180      213.11      179.01     -0.6
+alpha            7.5      9.6673        13.5    +80.0
+beta           1.772     0.82574      3.1896    +80.0
+m1             60000       63507       10000    -83.3
+m2             40000       82221       10000    -75.0
+m3             50000       71793       10000    -80.0
+NN relative L2 error on [0,1800]: Ip 0.557, Ii 0.412, G 0.127, h1 0.512, h2 0.482, h3 0.460
+Forecast G rel. L2 error, t in (1800,3000]: 0.2133
+
+=== runs/hidden2_ref_seed0  (hidden2_ref, 451.9 min) ===
+param           true        init    inferred    err %
+Vp                 3           3           2    -33.3
+Vi                11          11      7.8896    -28.3
+Vg                10          10      7.8922    -21.1
+E                0.2         0.2     0.17367    -13.2
+tp                 6           6      7.9999    +33.3
+ti               100         100      82.636    -17.4
+td                12        12.5      11.232     -6.4
+k             0.0083      0.0083   0.0084954     +2.4
+Rm               209         209      138.63    -33.7
+a1               6.6         6.6      6.5415     -0.9
+C1               300         300      324.05     +8.0
+C2               144         144      50.716    -64.8
+C4                80          80      69.678    -12.9
+C5                26          26      25.122     -3.4
+Ub                72          72      58.009    -19.4
+U0C3            0.04        0.04    0.032574    -18.6
+UmC3             0.9         0.9     0.63387    -29.6
+Rg               180         180         144    -20.0
+alpha            7.5         7.5      8.0673     +7.6
+beta           1.772       1.772      1.8648     +5.2
+m1             60000       55000       46273    -22.9
+m2             40000       55000       30856    -22.9
+m3             50000       55000       38567    -22.9
+NN relative L2 error on [0,1800]: Ip 0.097, Ii 0.034, G 0.000, h1 0.074, h2 0.061, h3 0.052
+Forecast G rel. L2 error, t in (1800,3000]: 0.0450
+
+=== runs/hidden2_seed0  (hidden2, 451.9 min) ===
+param           true        init    inferred    err %
+Vp                 3      3.5149      3.8096    +27.0
+Vi                11      11.544      11.938     +8.5
+Vg                10      9.8876          13    +30.0
+E                0.2     0.16098     0.18127     -9.4
+tp                 6      4.6325      4.3199    -28.0
+ti               100      69.145      114.57    +14.6
+td                12      13.033      8.3338    -30.6
+k             0.0083   0.0050184     0.00166    -80.0
+Rm               209      336.21      282.66    +35.2
+a1               6.6       3.284      5.7152    -13.4
+C1               300       281.6       368.5    +22.8
+C2               144      124.58      28.911    -79.9
+C4                80      52.589         144    +80.0
+C5                26      34.279        46.8    +80.0
+Ub                72      85.244       129.6    +80.0
+U0C3            0.04    0.051559       0.072    +80.0
+UmC3             0.9      0.4194        0.18    -80.0
+Rg               180      146.07      251.25    +39.6
+alpha            7.5      7.6904      2.0272    -73.0
+beta           1.772      1.6058      3.1896    +80.0
+m1             60000       28549       10000    -83.3
+m2             40000       45731       10000    -75.0
+m3             50000  1.2984e+05       10000    -80.0
+NN relative L2 error on [0,1800]: Ip 0.594, Ii 0.435, G 0.155, h1 0.540, h2 0.500, h3 0.469
+Forecast G rel. L2 error, t in (1800,3000]: 0.2711
+
+=== runs/test1_ref_seed0  (test1_ref, 213.6 min) ===
+param           true        init    inferred    err %
+E                0.2         0.2     0.21143     +5.7
+tp                 6           6      6.7077    +11.8
+ti               100         100      95.508     -4.5
+td                12        12.5      11.774     -1.9
+k             0.0083      0.0083   0.0083191     +0.2
+Rm               209         209      221.97     +6.2
+a1               6.6         6.6       6.586     -0.2
+C1               300         300      315.31     +5.1
+C2               144         144      52.412    -63.6
+C4                80          80      69.509    -13.1
+C5                26          26      25.438     -2.2
+Ub                72          72      68.423     -5.0
+U0C3            0.04        0.04    0.045106    +12.8
+UmC3             0.9         0.9     0.80219    -10.9
+Rg               180         180      180.88     +0.5
+alpha            7.5         7.5      7.8033     +4.0
+beta           1.772       1.772      1.8689     +5.5
+NN relative L2 error on [0,1800]: Ip 0.045, Ii 0.019, G 0.000, h1 0.037, h2 0.032, h3 0.029
+Forecast G rel. L2 error, t in (1800,3000]: 0.0051
+
+=== runs/test1_seed0  (test1, 232.7 min) ===
+param           true        init    inferred    err %
+E                0.2     0.25149     0.20595     +3.0
+tp                 6      6.2719      6.8493    +14.2
+ti               100      98.502      98.192     -1.8
+td                12      10.874      14.859    +23.8
+k             0.0083   0.0037599     0.00166    -80.0
+Rm               209      80.026      74.795    -64.2
+a1               6.6      7.2756      7.5075    +13.8
+C1               300      181.39      201.63    -32.8
+C2               144      231.65      108.49    -24.7
+C4                80      39.806       143.7    +79.6
+C5                26      24.406      17.968    -30.9
+Ub                72      62.292      129.17    +79.4
+U0C3            0.04    0.026294    0.071058    +77.6
+UmC3             0.9      1.1866     0.18153    -79.8
+Rg               180      213.11      222.83    +23.8
+alpha            7.5      9.6673        13.5    +80.0
+beta           1.772     0.82574      3.1829    +79.6
+NN relative L2 error on [0,1800]: Ip 0.599, Ii 0.435, G 0.152, h1 0.547, h2 0.509, h3 0.480
+Forecast G rel. L2 error, t in (1800,3000]: 0.2860
+
+=== runs/test2_ref_seed0  (test2_ref, 212.9 min) ===
+param           true        init    inferred    err %
+Vp                 3           3      2.4136    -19.5
+Vi                11          11      9.8075    -10.8
+Vg                10          10      10.256     +2.6
+E                0.2         0.2     0.21678     +8.4
+tp                 6           6      7.9543    +32.6
+ti               100         100      82.208    -17.8
+td                12        12.5      11.253     -6.2
+k             0.0083      0.0083   0.0085169     +2.6
+Rm               209         209      167.87    -19.7
+a1               6.6         6.6      6.4938     -1.6
+C1               300         300      328.04     +9.3
+C2               144         144      52.784    -63.3
+C4                80          80      67.276    -15.9
+C5                26          26      24.942     -4.1
+Ub                72          72      76.059     +5.6
+U0C3            0.04        0.04    0.043336     +8.3
+UmC3             0.9         0.9     0.80742    -10.3
+Rg               180         180      188.04     +4.5
+alpha            7.5         7.5      8.1543     +8.7
+beta           1.772       1.772      1.9094     +7.8
+NN relative L2 error on [0,1800]: Ip 0.109, Ii 0.044, G 0.000, h1 0.086, h2 0.072, h3 0.064
+Forecast G rel. L2 error, t in (1800,3000]: 0.0076
+
+=== runs/test2_seed0  (test2, 221.4 min) ===
+param           true        init    inferred    err %
+Vp                 3      3.5149      3.8061    +26.9
+Vi                11      11.544      7.0817    -35.6
+Vg                10      9.8876          13    +30.0
+E                0.2     0.16098     0.21719     +8.6
+tp                 6      4.6325      4.3127    -28.1
+ti               100      69.145      61.498    -38.5
+td                12      13.033      16.667    +38.9
+k             0.0083   0.0050184     0.00166    -80.0
+Rm               209      336.21      281.75    +34.8
+a1               6.6       3.284      5.6686    -14.1
+C1               300       281.6      382.31    +27.4
+C2               144      124.58      28.976    -79.9
+C4                80      52.589       59.44    -25.7
+C5                26      34.279      16.685    -35.8
+Ub                72      85.244        73.2     +1.7
+U0C3            0.04    0.051559       0.008    -80.0
+UmC3             0.9      0.4194      1.5798    +75.5
+Rg               180      146.07      127.08    -29.4
+alpha            7.5      7.6904        13.5    +80.0
+beta           1.772      1.6058      3.1896    +80.0
+NN relative L2 error on [0,1800]: Ip 0.556, Ii 0.390, G 0.134, h1 0.508, h2 0.475, h3 0.451
+Forecast G rel. L2 error, t in (1800,3000]: 0.1490
+
+figures written to <workdir>/figures
+   data.png
+   forecast_hidden1.png
+   forecast_hidden1_ref.png
+   forecast_hidden2.png
+   forecast_hidden2_ref.png
+   forecast_test1.png
+   forecast_test1_ref.png
+   forecast_test2.png
+   forecast_test2_ref.png
+   loss_forward.png
+   loss_hidden1.png
+   loss_hidden1_ref.png
+   loss_hidden2.png
+   loss_hidden2_ref.png
+   loss_test1.png
+   loss_test1_ref.png
+   loss_test2.png
+   loss_test2_ref.png
+   param_errors.png
+   param_history_hidden1.png
+   param_history_hidden1_ref.png
+   param_history_hidden2.png
+   param_history_hidden2_ref.png
+   param_history_test1.png
+   param_history_test1_ref.png
+   param_history_test2.png
+   param_history_test2_ref.png
+   param_table_all.csv
+   states_forward.png
+   states_hidden1.png
+   states_hidden1_ref.png
+   states_hidden2.png
+   states_hidden2_ref.png
+   states_test1.png
+   states_test1_ref.png
+   states_test2.png
+   states_test2_ref.png
+
+===== finished Sun Nov 22 03:10:41 IST 2026 =====

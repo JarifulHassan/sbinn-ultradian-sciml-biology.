@@ -1,0 +1,27 @@
+# Inverse test cases = all inverse tests of the paper. Only glucose G is observed.
+# `unknown`: parameters the SBINN infers; every other parameter is fixed at its nominal value (model.yaml).
+# m1..m3 = meal sizes [mg], t1..t3 = meal times [min].  iters2 = stage-2 Adam iterations (paper Table 1).
+
+test1:      # paper Table 5, Test 1: volumes known
+  unknown: [E, tp, ti, td, k, Rm, a1, C1, C2, C4, C5, Ub, U0C3, UmC3, Rg, alpha, beta]
+  iters2: 600000
+
+test2:      # paper Table 5, Test 2: all 20 parameters unknown
+  unknown: [Vp, Vi, Vg, E, tp, ti, td, k, Rm, a1, C1, C2, C4, C5, Ub, U0C3, UmC3, Rg, alpha, beta]
+  iters2: 600000
+
+hidden1:    # paper S4 Table, Test 1: meal sizes unknown (times known), volumes known
+  unknown: [E, tp, ti, td, k, Rm, a1, C1, C2, C4, C5, Ub, U0C3, UmC3, Rg, alpha, beta, m1, m2, m3]
+  iters2: 1500000
+
+hidden2:    # paper S4 Table, Test 2: meal sizes + all 20 parameters unknown
+  unknown: [Vp, Vi, Vg, E, tp, ti, td, k, Rm, a1, C1, C2, C4, C5, Ub, U0C3, UmC3, Rg, alpha, beta, m1, m2, m3]
+  iters2: 1500000
+
+hidden3:    # paper S4 Table, Test 3: meal times + sizes unknown; known Vp, Vi, Vg, E, k, Rm, a1, C1
+  unknown: [tp, ti, td, C2, C4, C5, Ub, U0C3, UmC3, Rg, alpha, beta, t1, t2, t3, m1, m2, m3]
+  iters2: 1500000
+
+hidden4:    # paper S4 Table, Test 4: meal times + sizes unknown; known Vp, Vi, Vg, E, tp, ti, td, k
+  unknown: [Rm, a1, C1, C2, C4, C5, Ub, U0C3, UmC3, Rg, alpha, beta, t1, t2, t3, m1, m2, m3]
+  iters2: 1500000   # the paper reports that this case fails
